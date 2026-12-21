@@ -2,6 +2,17 @@
 
 I build iOS apps and SwiftUI tools. I like the details you can feel with your thumb, like how a header settles as you scroll or how a button springs back when you let go.
 
+### GitHub activity
+
+<img width="100%" src="./stats.svg" alt="GitHub contributions, active days, busiest day and original public repository count">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake-dark.svg">
+  <img width="100%" src="./snake.svg" alt="A snake eating the squares on my GitHub contribution calendar">
+</picture>
+
+<sub>Activity over the past year · Best day counts contributions in a single day · Public repo count excludes forks · Updated daily</sub>
+
 ### Same distance, different feel
 
 <img width="100%" src="./motion.svg" alt="Three dots travel the same distance. Linear moves at constant speed, ease-in-out slows at both ends, and spring overshoots the target before settling.">
