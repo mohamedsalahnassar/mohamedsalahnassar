@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
+<defs>
+<radialGradient id="sky" cx=".78" cy=".52" r=".64"><stop stop-color="#302450"/><stop offset="1" stop-color="#0c1021"/></radialGradient>
+<linearGradient id="ink" x2="1" y2="1"><stop stop-color="#6fffea"/><stop offset=".48" stop-color="#9093ff"/><stop offset=".8" stop-color="#ff90bc"/><stop offset="1" stop-color="#ffbd81"/></linearGradient>
+<clipPath id="crop"><rect width="1000" height="280" rx="20"/></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion:no-preference){#spin{animation:rotate 75s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}}</style>
+<g clip-path="url(#crop)">
+<rect width="1000" height="280" fill="url(#sky)"/>
+<g transform="translate(786 140) rotate(-25) scale(1 .74)">
+<g id="spin" stroke="url(#ink)" stroke-width="1.6" fill="none">
+<ellipse transform="rotate(0.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(4.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(9.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(13.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(18.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(22.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(27.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(31.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(36.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(40.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(45.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(49.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(54.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(58.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(63.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(67.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(72.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(76.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(81.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(85.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(90.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(94.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(99.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(103.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(108.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(112.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(117.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(121.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(126.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(130.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(135.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(139.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(144.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(148.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(153.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(157.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(162.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(166.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(171.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(175.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(180.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(184.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(189.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(193.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(198.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(202.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(207.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(211.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(216.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(220.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(225.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(229.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(234.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(238.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(243.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(247.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(252.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(256.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(261.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(265.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(270.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(274.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(279.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(283.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(288.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(292.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(297.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(301.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(306.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(310.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(315.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(319.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(324.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(328.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(333.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(337.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(342.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(346.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(351.0) translate(132 0) rotate(38)" rx="78" ry="114"/>
+<ellipse transform="rotate(355.5) translate(132 0) rotate(38)" rx="78" ry="114"/>
+</g></g>
+<g font-family="Arial, sans-serif">
+<text x="53" y="83" font-family="monospace" font-size="18" letter-spacing="3" fill="#79e9df">iOS DEVELOPER</text>
+<text x="49" y="157" font-size="57" font-weight="700" letter-spacing="-2.6" fill="white">Mohamed Nassar</text>
+<text x="52" y="207" font-size="25" fill="#c7c8ea">SwiftUI  ·  Motion  ·  Developer tools</text>
+</g></g></svg>

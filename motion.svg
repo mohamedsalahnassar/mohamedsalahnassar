@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<style>
+@media (prefers-reduced-motion:no-preference){
+circle{animation:travel 2s infinite alternate}
+#linear{animation-timing-function:linear}
+#ease{animation-timing-function:ease-in-out}
+#spring{animation-name:bounce}
+@keyframes travel{0%,25%{transform:translateX(0)}75%,100%{transform:translateX(600px)}}
+@keyframes bounce{0%,25%{transform:translateX(0)}41%{transform:translateX(674px)}52%{transform:translateX(584px)}63%{transform:translateX(604px)}75%,100%{transform:translateX(600px)}}
+}
+</style>
+<rect width="1000" height="180" rx="18" fill="#101427"/>
+<path d="M830 16V164" stroke="#8285a8" stroke-dasharray="4 5"/>
+<text x="36" y="48" font-family="Arial,sans-serif" font-size="24" fill="#70eee5">Linear</text><path d="M230 40H930" stroke="#343954" stroke-width="3"/><circle id="linear" cx="230" cy="40" r="12" fill="#70eee5" transform="translate(360 0)"/>
+<text x="36" y="98" font-family="Arial,sans-serif" font-size="24" fill="#b79aff">Ease in out</text><path d="M230 90H930" stroke="#343954" stroke-width="3"/><circle id="ease" cx="230" cy="90" r="12" fill="#b79aff" transform="translate(410 0)"/>
+<text x="36" y="148" font-family="Arial,sans-serif" font-size="24" fill="#ffb17d">Spring</text><path d="M230 140H930" stroke="#343954" stroke-width="3"/><circle id="spring" cx="230" cy="140" r="12" fill="#ffb17d" transform="translate(659 0)"/>
+</svg>
